@@ -1,2 +1,2 @@
 Main Page
-$A=A$
+`$A=A$`
